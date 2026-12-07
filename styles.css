@@ -1,0 +1,33 @@
+:root { --bg: #0f1117; --card: #1a1d27; --accent: #6c8cff; --text: #e8eaef; --muted: #8b90a0; --crash: #ff6b6b; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, sans-serif; }
+.container { max-width: 980px; margin: 0 auto; padding: 24px 16px 80px; }
+header h1 { margin: 0 0 8px; font-size: 1.8rem; }
+.subtitle { color: var(--muted); margin: 0 0 20px; line-height: 1.45; }
+#progress, #status, #sectionLabel, #currentChord { margin: 6px 0; font-size: 0.95rem; }
+#sectionLabel { font-weight: 600; color: var(--accent); }
+.timeline-wrap { position: relative; height: 48px; background: var(--card); border-radius: 8px; margin: 16px 0; overflow: hidden; }
+#timeline { display: flex; height: 100%; }
+.section-block { display: flex; align-items: center; justify-content: center; font-size: 0.75rem; font-weight: 600; border-right: 1px solid #2a2e3a; text-transform: uppercase; letter-spacing: 0.5px; }
+.section-block.intro { background: #2a3a4a; }
+.section-block.verse { background: #2a4a3a; }
+.section-block.chorus { background: #4a2a3a; }
+.section-block.bridge { background: #3a3a2a; }
+.section-block.outro { background: #2a2a4a; }
+.section-block.loop { background: #3a2a4a; }
+.section-block.build { background: var(--crash); color: #111; }
+#playhead { position: absolute; top: 0; left: 0; height: 100%; width: 0%; background: rgba(108,140,255,0.35); pointer-events: none; transition: width 0.05s linear; }
+.controls, .part-controls, .buttons { display: flex; flex-wrap: wrap; gap: 12px 16px; margin: 12px 0; align-items: center; }
+label { display: flex; align-items: center; gap: 6px; font-size: 0.9rem; }
+input[type="number"], input[type="text"], select { background: #252833; border: 1px solid #3a3f50; color: var(--text); padding: 6px 8px; border-radius: 6px; }
+input[type="range"] { width: 80px; }
+button { background: var(--accent); color: #fff; border: 0; padding: 10px 16px; border-radius: 8px; cursor: pointer; font-weight: 600; }
+button:hover { filter: brightness(1.1); }
+.keyboard-wrap { margin: 20px 0; }
+#keyboard { display: flex; position: relative; height: 120px; user-select: none; }
+.key { position: relative; border: 1px solid #111; border-radius: 0 0 4px 4px; cursor: pointer; }
+.key.white { width: 36px; height: 120px; background: #f0f0f0; z-index: 1; }
+.key.black { width: 22px; height: 72px; background: #222; margin: 0 -11px; z-index: 2; }
+.key.active { background: var(--accent) !important; }
+#midiStatus { font-size: 0.8rem; color: var(--muted); margin-top: 6px; }
+.note { font-size: 0.8rem; color: var(--muted); line-height: 1.4; margin-top: 24px; }
