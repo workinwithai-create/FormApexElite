@@ -2,7 +2,7 @@
 
 True next-level multi-section form desk with crash-build handoffs.
 
-Advances FormApexNext / NextLevelFormDeskPro / CrashBuild / MelodyLock / BassLock into a single elite arrangement engine.
+**Milestone advanced: complete production-ready script.js with full WorkinWithAI Audio Engine ship-gate, crash-build forms, stems export, seeded humanize (live only), Web MIDI, exact folded-tail exports.**
 
 Piano chord bed + scale-locked melody + bass lock + drum pocket. Real Intro / Verse / Chorus / Bridge / Outro structure. Density changes by section. Last bar of key sections becomes a building fill (snare rolls, open hats, densifying kicks, tom hits) ending on a crash that hands the section off.
 
@@ -36,3 +36,5 @@ Samples: FluidR3_GM from gleitz/midi-js-soundfonts pinned to commit `cb9033fb6b8
 Forms: Loop, Standard, Verse/Chorus, Long, CrashBuild (section + explicit build/crash handoff).
 
 Seeded humanize (live only) adds subtle timing variation except on downbeats. Export path is pure grid.
+
+**Status: Source complete on GitHub. Live deployment pending Vercel project creation (next milestone). Free — no license gate required.**
